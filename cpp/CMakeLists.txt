@@ -29,7 +29,7 @@ if(CMAKE_BUILD_TYPE STREQUAL "Debug")
 endif()
 
 # Find Boost for logging
-find_package(Boost REQUIRED COMPONENTS log log_setup thread filesystem system)
+find_package(Boost REQUIRED COMPONENTS log log_setup thread filesystem)
 
 # Platform detection
 if(WIN32)
@@ -74,7 +74,6 @@ target_link_libraries(zerobuffer
         Boost::log_setup
         Boost::thread
         Boost::filesystem
-        Boost::system
 )
 
 # Compiler features
